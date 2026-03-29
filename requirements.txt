@@ -1,0 +1,24 @@
+# ── AutoGen (Microsoft, modern async-first architecture) ─────────────────────
+autogen-agentchat==0.7.5
+autogen-ext[openai]==0.7.5
+
+# ── Resume Parsing ────────────────────────────────────────────────────────────
+PyMuPDF
+python-docx
+
+# ── Web Search via Serper.dev (Google Search API — 2500 free queries on signup) ───
+duckduckgo-search
+beautifulsoup4
+lxml
+
+# ── Streamlit UI ──────────────────────────────────────────────────────────────
+streamlit
+
+# ── Async bridge (lets asyncio work inside Streamlit's event loop) ────────────
+nest_asyncio
+
+# ── Environment variables (.env file support) ─────────────────────────────────
+python-dotenv
+
+# ── HTTP client ───────────────────────────────────────────────────────────────
+httpx
